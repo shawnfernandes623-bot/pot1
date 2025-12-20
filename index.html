@@ -219,11 +219,8 @@ section{padding:120px 60px}
 }
 
 .skills-container {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 60px;
-  margin-top: 60px;
-  align-items: start;
+  max-width: 800px;
+  margin: 60px auto 0;
 }
 
 .skill-item {
@@ -320,7 +317,7 @@ section{padding:120px 60px}
 
 @media(max-width:900px){
   #home,#about{flex-direction:column;text-align:center}
-  .service-grid,.expertise-grid,.contact-container,.skills-container{grid-template-columns:1fr}
+  .service-grid,.expertise-grid,.contact-container{grid-template-columns:1fr}
 }
 
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -392,79 +389,39 @@ section{padding:120px 60px}
   <h2>My <span style="color:#2ecc71">Skills</span></h2>
   
   <div class="skills-container">
-    <div>
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>HTML</span><span>90%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:90%"></div>
-        </div>
+    <div class="skill-item">
+      <div class="skill-label">
+        <span>HTML</span><span>90%</span>
       </div>
-
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>CSS</span><span>85%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:85%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>JavaScript</span><span>80%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:80%"></div>
-        </div>
-      </div>
-
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>MATLAB</span><span>75%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:75%"></div>
-        </div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="width:90%"></div>
       </div>
     </div>
-    
-    <div>
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>HTML</span><span>90%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:90%"></div>
-        </div>
-      </div>
 
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>CSS</span><span>85%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:85%"></div>
-        </div>
+    <div class="skill-item">
+      <div class="skill-label">
+        <span>CSS</span><span>85%</span>
       </div>
-
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>JavaScript</span><span>80%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:80%"></div>
-        </div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="width:85%"></div>
       </div>
+    </div>
 
-      <div class="skill-item">
-        <div class="skill-label">
-          <span>MATLAB</span><span>75%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" style="width:75%"></div>
-        </div>
+    <div class="skill-item">
+      <div class="skill-label">
+        <span>JavaScript</span><span>80%</span>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="width:80%"></div>
+      </div>
+    </div>
+
+    <div class="skill-item">
+      <div class="skill-label">
+        <span>MATLAB</span><span>75%</span>
+      </div>
+      <div class="skill-bar">
+        <div class="skill-fill" style="width:75%"></div>
       </div>
     </div>
   </div>
